@@ -12,13 +12,32 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Triangulo4B">
         <activity
-            android:name=".Vistas.TrapecioActivity"
+            android:name=".Vistas.MenuFiguras"
             android:exported="true">
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+
+        </activity>
+            <activity
+                android:name=".Vistas.MainActivityRectangulo"
+                android:exported="true" >
+
+            </activity>
+            <activity
+                android:name=".Vistas.MainActivity"
+                android:exported="true" >
+            </activity>
+        <activity
+            android:name=".Vistas.TrapecioActivity"
+            android:exported="true" >
+        </activity>
+        <activity
+            android:name=".Vistas.CuadradoActivity"
+            android:exported="true" >
         </activity>
     </application>
 

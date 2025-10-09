@@ -23,6 +23,11 @@ class TrapecioActivity:AppCompatActivity(), ContratoTrapecio.Vista
         val txtLado2 = findViewById<EditText>(R.id.edtLado2)
         val btnArea = findViewById<Button>(R.id.btnArea)
         val btnPerimetro = findViewById<Button>(R.id.btnPerimetro)
+        val btnRegresar = findViewById<Button>(R.id.btnRegresar)
+
+        btnRegresar.setOnClickListener {
+            finish()
+        }
         txvRes = findViewById(R.id.txvRes)
 
         presentador = TrapecioPresentador(this)

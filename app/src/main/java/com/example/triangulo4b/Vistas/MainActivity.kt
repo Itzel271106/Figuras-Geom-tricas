@@ -1,5 +1,6 @@
 package com.example.triangulo4b.Vistas
 
+
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -12,7 +13,7 @@ import com.example.triangulo4b.Contratos.ContratoTriangulo
 import com.example.triangulo4b.Presentadores.TrianguloPresentador
 import com.example.triangulo4b.R
 import kotlin.math.sqrt
-
+import android.content.Intent
 class MainActivity : AppCompatActivity(), ContratoTriangulo.Vista
 {
     //declara a txvRes
@@ -38,6 +39,11 @@ class MainActivity : AppCompatActivity(), ContratoTriangulo.Vista
         val btnperimentro=findViewById<Button>(R.id.btnPerimetro)
         val btntipo=findViewById<Button>(R.id.btnTipo)
         val txvRes=findViewById<TextView>( R.id.txvRes)
+        val btnRegresar = findViewById<Button>(R.id.btnRegresar)
+
+        btnRegresar.setOnClickListener {
+            finish()
+        }
 
         //incializamos el presentador
         presentador= TrianguloPresentador(vista=this)
@@ -78,6 +84,12 @@ class MainActivity : AppCompatActivity(), ContratoTriangulo.Vista
                 tipo= "El triangulo es Isoceles"
             txvRes.text=tipo;
 
+        }
+
+        btnRegresar.setOnClickListener {
+            val intent = Intent(this, MenuFiguras::class.java)
+            startActivity(intent)
+            finish()
         }
 
 
